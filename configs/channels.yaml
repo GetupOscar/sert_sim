@@ -1,0 +1,10 @@
+channels:
+  - name: awgn
+    params: {}
+  - name: rayleigh
+    params:
+      block: true
+  - name: rician
+    params:
+      block: true
+      K_factor: 3.0

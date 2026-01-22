@@ -1,0 +1,34 @@
+# ImageNet-100 main configuration
+exp_name: imagenet100_main
+seed: 123
+
+dataset:
+  name: imagenet100
+  num_classes: 100
+  data_root: /path/to/imagenet100
+  img_size: 224
+
+model:
+  tokenizer:
+    type: vqvae
+    pretrained_path: ""  # set path to pretrained tokenizer if available
+    K: 1024
+    L: 256
+    img_size: 224
+    patch_size: 14
+
+train:
+  batch_size: 64
+  epochs_task: 10
+  epochs_completion: 8
+
+phy:
+  snr_grid: [0, 5, 10, 15]
+  N_grid: [128, 256, 384]
+  ldpc_rates: [0.333, 0.5, 0.666, 0.75]
+  base_rate: 0.333
+
+utility:
+  num_groups: 4
+  oracle_subsample: 0.1
+  grad_subsample: 0.1

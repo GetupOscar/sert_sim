@@ -1,0 +1,34 @@
+# CIFAR-10 debug configuration
+exp_name: cifar10_debug
+seed: 123
+
+dataset:
+  name: cifar10
+  num_classes: 10
+  data_root: ./data
+  img_size: 32
+
+model:
+  tokenizer:
+    type: vqvae
+    pretrained_path: ""  # leave empty to train fallback VQ-VAE
+    K: 1024
+    L: 256
+    img_size: 32
+    patch_size: 2
+
+train:
+  batch_size: 128
+  epochs_task: 20
+  epochs_completion: 15
+
+phy:
+  snr_grid: [0, 5, 10, 15]
+  N_grid: [128, 256, 384]
+  ldpc_rates: [0.333, 0.5, 0.666, 0.75]
+  base_rate: 0.333
+
+utility:
+  num_groups: 4
+  oracle_subsample: 0.2
+  grad_subsample: 0.2

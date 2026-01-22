@@ -1,0 +1,8 @@
+ldpc:
+  rates: [0.333, 0.5, 0.666, 0.75]
+  block_len: 1024
+  bp_iters: 15
+
+modem:
+  scheme: 16qam
+

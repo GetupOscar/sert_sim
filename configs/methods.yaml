@@ -1,0 +1,8 @@
+methods:
+  - jpeg_digital
+  - deepjscc
+  - sert_uni
+  - sert_uep
+  - sert_gc
+  - sert_full_grad
+  - sert_full_mask_oracle

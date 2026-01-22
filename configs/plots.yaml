@@ -1,0 +1,17 @@
+figs:
+  fig3:
+    title: Acc vs SNR
+  fig4:
+    title: TER/SER/TBER vs SNR
+  fig5:
+    title: Acc vs Budget
+  fig6:
+    title: Acc vs TER scatter
+  fig7:
+    title: Qualitative example
+  fig8:
+    title: SER vs SNR
+  fig9:
+    title: Acc vs TBER scatter
+  fig10:
+    title: Robustness heatmaps
